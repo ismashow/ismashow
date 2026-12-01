@@ -19,7 +19,7 @@
 
 ![Wave divider](./wavegithub21.png)
 
-## 🧠 About me
+## About me
 
 I like trying out different ideas and turning them into hands-on projects. My head tends to think about ten things at once, and that's where the unusual paths come from. Coffee is my fuel and music helps me stay focused.
 
@@ -27,7 +27,7 @@ I like trying out different ideas and turning them into hands-on projects. My he
 - 🔭 **Exploring:** AI and distributed computing
 - 💬 **Talk to me about:** technology, decentralization, experimental projects and innovation
 
-## 🛠️ Tech stack
+## Tech stack
 
 | Area | Tools |
 | :--- | :--- |
@@ -36,7 +36,7 @@ I like trying out different ideas and turning them into hands-on projects. My he
 | **Web** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="40" height="40"/> |
 | **DevOps** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/podman/podman-original.svg" alt="Podman" title="Podman" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"/> |
 
-## 🚀 Featured projects
+## Featured projects
 
 | Project | What it is | Built with |
 | :--- | :--- | :--- |
@@ -45,7 +45,7 @@ I like trying out different ideas and turning them into hands-on projects. My he
 | 🏁 [**Toretto vs Brian**](https://github.com/ismashow/Joguinho-Velozes-e-Furiosos) | Street racing mini game, a project challenge from DIO (Digital Innovation One) | JavaScript, Node.js |
 | 💼 [**Portfolio**](https://github.com/ismashow/portfolio-tailwind-byron) | Personal portfolio page | HTML, Tailwind CSS |
 
-## 🧪 Idea lab
+## Idea lab
 
 I enjoy putting into practice things that usually stay theoretical:
 
@@ -56,13 +56,13 @@ I enjoy putting into practice things that usually stay theoretical:
 
 > These aren't production projects, but playgrounds where I learn, make mistakes, adjust and discover new possibilities.
 
-## 📊 On GitHub
+## On GitHub
 
 <p align="center">
   <img alt="Summary of my GitHub contributions" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ismashow&theme=radical" width="100%">
 </p>
 
-## 🎧 Beyond code
+## Beyond code
 
 - 🎶 **Music:** rock 🎸, rap 🎤, pagode 🪕, reggae 🇪🇹 and forró 🪗
 - 📺 **Favorite show:** _Silicon Valley_

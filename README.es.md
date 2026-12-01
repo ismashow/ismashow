@@ -19,7 +19,7 @@
 
 ![Divisor ondulado](./wavegithub21.png)
 
-## 🧠 Sobre mí
+## Sobre mí
 
 Me gusta experimentar con ideas diferentes y convertirlas en proyectos prácticos. Mi cabeza suele pensar en diez cosas a la vez, y de ahí salen los caminos poco comunes. El café es mi combustible y la música me ayuda a mantener la concentración.
 
@@ -27,7 +27,7 @@ Me gusta experimentar con ideas diferentes y convertirlas en proyectos práctico
 - 🔭 **Explorando:** IA y computación distribuida
 - 💬 **Hablemos de:** tecnología, descentralización, proyectos experimentales e innovación
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 | Área | Herramientas |
 | :--- | :--- |
@@ -36,7 +36,7 @@ Me gusta experimentar con ideas diferentes y convertirlas en proyectos práctico
 | **Web** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="40" height="40"/> |
 | **DevOps** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/podman/podman-original.svg" alt="Podman" title="Podman" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"/> |
 
-## 🚀 Proyectos destacados
+## Proyectos destacados
 
 | Proyecto | Qué es | Hecho con |
 | :--- | :--- | :--- |
@@ -45,7 +45,7 @@ Me gusta experimentar con ideas diferentes y convertirlas en proyectos práctico
 | 🏁 [**Toretto vs Brian**](https://github.com/ismashow/Joguinho-Velozes-e-Furiosos) | Minijuego de carreras callejeras, un reto de proyecto de DIO (Digital Innovation One) | JavaScript, Node.js |
 | 💼 [**Portafolio**](https://github.com/ismashow/portfolio-tailwind-byron) | Página de portafolio personal | HTML, Tailwind CSS |
 
-## 🧪 Laboratorio de ideas
+## Laboratorio de ideas
 
 Disfruto llevar a la práctica cosas que normalmente se quedan en la teoría:
 
@@ -56,13 +56,13 @@ Disfruto llevar a la práctica cosas que normalmente se quedan en la teoría:
 
 > No son proyectos de producción, sino espacios de juego donde aprendo, me equivoco, ajusto y descubro nuevas posibilidades.
 
-## 📊 En GitHub
+## En GitHub
 
 <p align="center">
   <img alt="Resumen de mis contribuciones en GitHub" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ismashow&theme=radical" width="100%">
 </p>
 
-## 🎧 Más allá del código
+## Más allá del código
 
 - 🎶 **Música:** rock 🎸, rap 🎤, pagode 🪕, reggae 🇪🇹 y forró 🪗
 - 📺 **Serie favorita:** _Silicon Valley_
