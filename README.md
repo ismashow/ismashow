@@ -4,7 +4,7 @@
   <b>🇺🇸 English</b> · <a href="https://github.com/ismashow/ismashow/blob/main/README.es.md">🇪🇸 Español</a>
 </p>
 
-<h1 align="center">Hi, I'm Ismael Bispo 👋</h1>
+<h1 align="center">Hi, I'm Isma 👋</h1>
 
 <p align="center">
   <b>Information Systems student at the Federal University of Itajubá (UNIFEI)</b><br>

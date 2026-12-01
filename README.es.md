@@ -4,7 +4,7 @@
   <a href="https://github.com/ismashow">🇺🇸 English</a> · <b>🇪🇸 Español</b>
 </p>
 
-<h1 align="center">Hola, soy Ismael Bispo 👋</h1>
+<h1 align="center">Hola, soy Isma 👋</h1>
 
 <p align="center">
   <b>Estudiante de Sistemas de Información en la Universidad Federal de Itajubá (UNIFEI)</b><br>
