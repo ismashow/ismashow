@@ -45,14 +45,14 @@ I like trying out different ideas and turning them into hands-on projects. My he
 | 🏁 [**Toretto vs Brian**](https://github.com/ismashow/Joguinho-Velozes-e-Furiosos) | Street racing mini game, a project challenge from DIO (Digital Innovation One) | JavaScript, Node.js |
 | 💼 [**Portfolio**](https://github.com/ismashow/portfolio-tailwind-byron) | Personal portfolio page | HTML, Tailwind CSS |
 
-## Idea lab
+## 🧪 Idea lab
 
 I enjoy putting into practice things that usually stay theoretical:
 
-- 🔐 **Security & privacy:** study environments about anonymity and the dark web
-- 🌐 **Decentralization:** alternatives to the centralized model, from messaging to marketplaces
-- 🤖 **Applied AI:** using models to solve problems in creative and sometimes unexpected ways
-- ⚙️ **DevOps & automation:** nothing beats watching processes run on their own after lots of coffee and debugging
+- **Security & privacy:** study environments about anonymity and the dark web
+- **Decentralization:** alternatives to the centralized model, from messaging to marketplaces
+- **Applied AI:** using models to solve problems in creative and sometimes unexpected ways
+- **DevOps & automation:** nothing beats watching processes run on their own after lots of coffee and debugging
 
 > These aren't production projects, but playgrounds where I learn, make mistakes, adjust and discover new possibilities.
 
@@ -64,9 +64,9 @@ I enjoy putting into practice things that usually stay theoretical:
 
 ## Beyond code
 
-- 🎶 **Music:** rock 🎸, rap 🎤, pagode 🪕, reggae 🇪🇹 and forró 🪗
-- 📺 **Favorite show:** _Silicon Valley_
-- 🌄 **Hobbies:** going to the beach and hiking
+- **Music:** rock 🎸, rap 🎤, pagode 🪕, reggae 🇪🇹 and forró 🪗
+- **Favorite show:** _Silicon Valley_
+- **Hobbies:** going to the beach and hiking
 
 ![Wave divider](./wavegithub21.png)
 

@@ -45,14 +45,14 @@ Me gusta experimentar con ideas diferentes y convertirlas en proyectos práctico
 | 🏁 [**Toretto vs Brian**](https://github.com/ismashow/Joguinho-Velozes-e-Furiosos) | Minijuego de carreras callejeras, un reto de proyecto de DIO (Digital Innovation One) | JavaScript, Node.js |
 | 💼 [**Portafolio**](https://github.com/ismashow/portfolio-tailwind-byron) | Página de portafolio personal | HTML, Tailwind CSS |
 
-## Laboratorio de ideas
+## 🧪 Laboratorio de ideas
 
 Disfruto llevar a la práctica cosas que normalmente se quedan en la teoría:
 
-- 🔐 **Seguridad y privacidad:** entornos de estudio sobre anonimato y dark web
-- 🌐 **Descentralización:** alternativas al modelo centralizado, desde mensajería hasta marketplaces
-- 🤖 **IA aplicada:** modelos usados para resolver problemas de forma creativa y, a veces, inesperada
-- ⚙️ **DevOps y automatización:** nada mejor que ver procesos funcionando solos después de mucho café y depuración
+- **Seguridad y privacidad:** entornos de estudio sobre anonimato y dark web
+- **Descentralización:** alternativas al modelo centralizado, desde mensajería hasta marketplaces
+- **IA aplicada:** modelos usados para resolver problemas de forma creativa y, a veces, inesperada
+- **DevOps y automatización:** nada mejor que ver procesos funcionando solos después de mucho café y depuración
 
 > No son proyectos de producción, sino espacios de juego donde aprendo, me equivoco, ajusto y descubro nuevas posibilidades.
 
@@ -64,9 +64,9 @@ Disfruto llevar a la práctica cosas que normalmente se quedan en la teoría:
 
 ## Más allá del código
 
-- 🎶 **Música:** rock 🎸, rap 🎤, pagode 🪕, reggae 🇪🇹 y forró 🪗
-- 📺 **Serie favorita:** _Silicon Valley_
-- 🌄 **Pasatiempos:** ir a la playa y hacer senderismo
+- **Música:** rock 🎸, rap 🎤, pagode 🪕, reggae 🇪🇹 y forró 🪗
+- **Serie favorita:** _Silicon Valley_
+- **Pasatiempos:** ir a la playa y hacer senderismo
 
 ![Divisor ondulado](./wavegithub21.png)
 
